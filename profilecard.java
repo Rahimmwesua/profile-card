@@ -1,36 +1,40 @@
 public class profilecard {
     public static void main(String[] args) {
+        // first name
+        String firstName = "RAHIMU"; 
 
-        //student name
-        String name = "Mwesua Rahimu";
+        // last name 
+        String lastName = "MWESUA"; 
 
-        // student ID
-        String studentId = "2024-04-08393";
+        //student ID number
+        String studentId = "2024-04-08393"; 
 
-        // Year of study
-        String year = "2nd Year";
+        //current year of study
+        String yearOfStudy = "2nd Year"; 
 
-        // programming background
-        String background= "I kwow C language and i`m beginer in java";
-        
+         // programming background
+        String programmingBackgroundLine = "I know programming in c and python";
+
         // course goal
-        String goal = "I want to build a pharmacy system using java at the end of this course";
+        String courseGoalLine = "I want to a pharmacy management system "; 
 
-         // fun fact
-        String funfact = "I can solve a rubik`s cube in under 5 minutes";
+        // fun fact
+        String funFactLine = "I can solve a Rubik's cube"; 
+        
+        System.out.println("╔══════════════════════════════════════════════════╗");
+        System.out.println("║              CS 234 - JAVA PROFILE CARD          ║");
+        System.out.println("╠══════════════════════════════════════════════════╣");
+        System.out.println("║  Name :    " + firstName + " " + lastName + "                     ║");
+        System.out.println("║  Student ID :    " + studentId + "               ║");
+        System.out.println("║  Year  :    " + yearOfStudy + "                         ║");
+        System.out.println("╠══════════════════════════════════════════════════╣");
+        System.out.println("║  Background  :                                   ║");
+        System.out.println("║  " + programmingBackgroundLine + "       ║");
+        System.out.println("╠══════════════════════════════════════════════════╣");
+        System.out.println("║  Goal :  " + courseGoalLine + "║");
+        System.out.println("╠══════════════════════════════════════════════════╣");
+        System.out.println("║  Fun Fact :   " + funFactLine +        "║");
+        System.out.println("╚══════════════════════════════════════════════════╝");
 
-        // print formated profile card
-        System.out.println("====================================================================================");
-        System.out.println("                   CS 234 - JAVA PROFILE CARD");
-        System.out.println("====================================================================================");
-        System.out.println("Name    : " + name);
-        System.out.println("Student ID    : " + studentId);
-        System.out.println("Year    :" + year);
-        System.out.println("Background    : " + background);
-        System.out.println("------------------------------------------------------------------------------------");
-        System.out.println("Goal    : " + goal );
-        System.out.println("------------------------------------------------------------------------------------");
-        System.out.println("Fun fact    : " + funfact);
-        System.out.println("=====================================================================================");
     }
 }
